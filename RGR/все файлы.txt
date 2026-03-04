@@ -1,0 +1,20 @@
+компилируется в исполняемый файл Shifr_RGR
+fileio.cpp
+fileio.h
+
+main.cpp
+
+menu.cpp
+menu.h
+
+эти должны стать *.so
+{
+simple_replacement.cpp
+simple_replacement.h
+
+table_cipher.cpp
+table_cipher.h
+
+vernam_cipher.cpp
+vernam_cipher.h
+}
