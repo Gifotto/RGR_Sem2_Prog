@@ -12,11 +12,6 @@
 #include "menu.h"
 #include "fileio.h"
 
-//#include "vernam_cipher.h"
-//#include "table_cipher.h"
-//#include "simple_replacement.h"
-
-
 using namespace std;
 
 using CipherFunc = void(*)(const string&, const string&, const string&, int);
@@ -122,12 +117,12 @@ void runMenu() {
         if (choice == 0)
             break;
         
-				if (choice != 1 and choice != 2){
-            cout << "Ошибка: Введите 1 или 2.\n\n";
+				else if (choice != 1 and choice != 2){
+            cout << "Ошибка: Введите 1, 2 или 0.\n\n";
             continue;
             }
       
-        if (enMode == 2 and choice == 2){
+        else if (enMode == 2 and choice == 2){
             cout << "Расшифровка возможна только из файла. Повторите ввод... \n";
             continue;
             }
@@ -177,7 +172,6 @@ void runMenu() {
 
         // удаляем временные файлы
         remove(inputFile.c_str());
-        //remove(outputFile.c_str());
         break;
 			}
 			case 0: 
